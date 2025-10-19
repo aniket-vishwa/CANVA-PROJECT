@@ -1,0 +1,1 @@
+This repository contains a front-end HTML/CSS project replicating a design created on Canva. The project focuses on translating Canva designs into fully responsive, pixel-perfect web pages using HTML, CSS, and minimal JavaScript where required.
